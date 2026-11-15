@@ -32,11 +32,13 @@
 		<Compiler>
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
+			<Add option="-std=c++11" />
 		</Compiler>
 		<Unit filename="generators/generarCsv.cpp" />
 		<Unit filename="generators/generarCsv.h" />
 		<Unit filename="include/CsvLoader.h" />
 		<Unit filename="include/HashTable.h" />
+		<Unit filename="include/Menu.h" />
 		<Unit filename="include/HeapArray.h" />
 		<Unit filename="include/Pedido.h" />
 		<Unit filename="include/RBTree.h" />
@@ -45,6 +47,7 @@
 		<Unit filename="src/CsvLoader.cpp" />
 		<Unit filename="src/HashTable.cpp" />
 		<Unit filename="src/HeapArray.cpp" />
+		<Unit filename="src/Menu.cpp" />
 		<Unit filename="src/Pedido.cpp" />
 		<Unit filename="src/RBTree.cpp" />
 		<Unit filename="src/SistemaPedidos.cpp" />
